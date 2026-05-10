@@ -1,0 +1,29 @@
+{
+    "Стиральная машина":{
+        "price": 599,
+        "date": {
+            "day": 25,
+            "month": "03",
+            "year": 2026
+        },
+        "image": "https://5.imimg.com/data5/SELLER/Default/2023/7/326101249/SC/TH/BZ/41818140/lg-fhp1208z5p-fully-automatic-washing-machine-500x500.jpg"
+    },
+    "Микроволновая печь": {
+        "price": 99,
+        "date": {
+            "day": 17,
+            "month": "02",
+            "year": 2026
+        },
+        "image": "https://cdn11.bigcommerce.com/s-8vy557m296/images/stencil/original/products/299/3171/30_SMO1754JS_3QR_WEB__88254.1694796065.JPG?c=2"
+    },
+    "Тостер": {
+        "price": 29,
+        "date": {
+            "day": "09",
+            "month": 4,
+            "year": 2026
+        },
+        "image": "https://redmond.by/upload/resize_cache/iblock/758/a9c7uecdvnilut053fs2ikwkutot81u3/750_750_1/T906@2.jpg"
+    }
+}
